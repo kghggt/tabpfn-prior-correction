@@ -1,0 +1,11 @@
+task,label,creator,year,doi,event
+bike,DC Bike Sharing,H. Fanaee-T,2013,10.24432/C5W894,Hourly count
+seoul,Seoul Bike Sharing,S. Easwaramoorthy,2020,10.24432/C5F62R,Rental count
+energy,Appliances Energy,L. Candanedo,2017,10.24432/C5VC8G,Appliances
+occupancy,Occupancy,L. Candanedo,2016,10.24432/C5X01N,Occupied
+beijing,Beijing Multi-Site,S. Chen,2017,10.24432/C5RK5G,PM2.5
+bank,Bank Marketing,S. Moro et al.,2014,10.24432/C5K306,Subscription
+metro,Metro Traffic,J. Hogue,2019,10.24432/C5X60B,Traffic count
+air,Air Quality,S. Vito,2008,10.24432/C59K5F,CO
+parking,Parking Birmingham,D. Stolfi,2017,10.24432/C51K5Z,Occupied share
+gas,Gas Sensor Drift,A. Vergara,2012,10.24432/C5RP6W,Class 1

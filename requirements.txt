@@ -1,0 +1,12 @@
+# Reference analysis and GPU worker environment (CPython 3.10, Linux).
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+pyarrow==18.1.0
+scikit-learn==1.7.2
+lightgbm==4.7.0
+torch==2.8.0
+tabpfn==9.2.0
+tabicl==2.2.0
+matplotlib==3.10.9
+requests>=2.32,<3

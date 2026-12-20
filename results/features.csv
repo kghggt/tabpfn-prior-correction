@@ -1,0 +1,107 @@
+id,name,exact_low_cardinality_proxies,sensitivity_flag
+37,diabetes,,
+31,credit-g,,
+1464,blood-transfusion-service-center,,
+1480,ilpd,,
+1510,wdbc,,
+44,spambase,,
+1494,qsar-biodeg,,
+1489,phoneme,,
+1067,kc1,,
+1068,pc1,,
+40983,wilt,,
+40981,Australian,,
+38,sick,,
+310,mammography,,
+1056,mc1,,
+1050,pc3,,
+1049,pc4,,
+1065,kc3,,
+1467,climate-model-simulation-crashes,,
+1487,ozone-level-8hr,,
+3,kr-vs-kp,,
+15,breast-w,,
+25,colic,,
+50,tic-tac-toe,,
+59,ionosphere,,
+333,monks-problems-1,,
+1462,banknote-authentication,,
+1479,hill-valley,,
+1506,thoracic-surgery,,
+6332,cylinder-bands,,
+40701,churn,,
+40705,tokyo1,,
+41146,sylvine,,
+1461,bank-marketing,,
+179,adult,,
+24,mushroom,,
+49,heart-c,,
+56,vote,,
+151,electricity,,temporal prices
+311,oil_spill,,
+451,irish,Educational_level,deterministic Educational_level
+466,schizo,,subject ID
+470,profb,,teams recur
+717,rmftsa_ladata,,temporal mortality
+720,abalone,,
+722,pol,,
+724,analcatdata_vineyard,,row and year
+725,bank8FM,,
+727,2dplanes,,
+728,analcatdata_supreme,,
+734,ailerons,,flight dynamics
+737,space_ga,,
+750,pm10,,
+752,puma32H,,
+770,strikes,country_code,deterministic country_code
+807,kin8nm,,
+821,house_16H,,
+826,sensory,,repeated ratings
+831,autoMpg,,
+846,elevators,,flight dynamics
+847,wind,,temporal wind
+871,pollen,,
+886,no2,,
+897,colleges_aaup,,FICE
+901,fried,,
+915,plasma_retinol,,
+923,visualizing_soil,,spatial coordinates
+930,colleges_usnews,,FICE
+934,socmob,,
+958,segment,,
+959,nursery,health,deterministic health
+962,mfeat-morphological,,
+970,analcatdata_authorship,,book identifier
+977,letter,,
+979,waveform-5000,,
+980,optdigits,,
+983,cmc,,
+990,eucalyptus,,site clusters
+991,car,,
+994,vehicle,,
+997,balance-scale,,
+1004,synthetic_control,,
+1010,dermatology,,
+1011,ecoli,,
+1019,pendigits,,
+1021,page-blocks,,
+1046,mozilla4,,id and repeated intervals
+1120,MagicTelescope,,
+1460,banana,,
+1471,eeg-eye-state,,EEG series
+1496,ringnorm,,
+1498,sa-heart,,
+1504,steel-plates-fault,,possible derived target indicators
+1507,twonorm,,
+1511,wholesale-customers,,
+1524,vertebra-column,,
+4135,Amazon_employee_access,,role IDs
+4534,PhishingWebsites,,
+23381,dresses-sales,,
+40900,Satellite,,
+40999,jungle_chess_2pcs_endgame_elephant_elephant,,
+41156,ada,,
+42178,telco-customer-churn,,
+42477,default-of-credit-card-clients,,
+43893,ibm-employee-attrition,,EmployeeNumber
+43979,california,,

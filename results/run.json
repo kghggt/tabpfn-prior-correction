@@ -1,0 +1,34 @@
+{
+  "checkpoints": {
+    "icl": [
+      "tabicl-classifier-v2-20260212.ckpt",
+      "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0"
+    ],
+    "pfn": [
+      "v3/tabpfn-v3-classifier-v3_default.ckpt",
+      "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988"
+    ]
+  },
+  "code": {
+    "fetch.py": "fc46139e48e990183e67a9dc98ac41cc6fe77b47d2f54db8c83612c22e3ef1c8",
+    "protocol.py": "f7c5286631c18b4d45c710946e0e3063b73d75e9dfddf5b97bfec0625eff4764",
+    "runner.py": "85959379ed62c1de19e72f36ad0ea8352329ca19606f21718c202b77911c18dd"
+  },
+  "models": [
+    "pfn",
+    "icl",
+    "lr",
+    "lgb"
+  ],
+  "packages": {
+    "lightgbm": "4.7.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pyarrow": "18.1.0",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "tabicl": "2.2.0",
+    "tabpfn": "9.2.0",
+    "torch": "2.8.0"
+  }
+}

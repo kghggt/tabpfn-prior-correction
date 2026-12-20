@@ -1,0 +1,12 @@
+{
+  "follow": {
+    "decisions": 2880,
+    "max_error": 4.440892098500626e-16,
+    "max_refinement": 6.354356874016531e-08
+  },
+  "sweep": {
+    "decisions": 7200,
+    "max_error": 2.220446049250313e-16,
+    "max_refinement": 0.0
+  }
+}
